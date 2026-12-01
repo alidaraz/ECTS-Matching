@@ -1,0 +1,6 @@
+{
+  "name": "INDIMA Open — Academic Credential Evaluation",
+  "description": "Open-access academic credential evaluation, GPA calculation, ECTS conversion, and course-by-course transcript analysis with CIP & SCED classification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
